@@ -1,0 +1,27 @@
+# Real arrivals, scenario handling time.
+# Arrivals: hourly counts of NYC 311 service requests routed to the NYPD,
+# 3 Aug to 22 Nov 2026 (public data from NYC Open Data, dataset erm2-nwe9).
+# The 311 data has no handling times, so everything under [service] is a
+# scenario input chosen for the example, not a measured value.
+name = "311 requests routed to NYPD: triage desk, next week"
+
+[demand]
+history = "nyc311_nypd_hourly.csv"
+forecast = "auto"
+
+[service]
+aht_seconds = 180            # scenario input: 3 minutes to triage one request
+distribution = "lognormal"   # used by the simulation check
+aht_cv = 1.0
+target_service_level = 0.80
+target_seconds = 60
+max_occupancy = 0.85
+shrinkage = 0.30             # leave, breaks, training
+
+[shifts]
+lengths_hours = [4, 6, 8]
+cost_per_hour = 1.0
+
+[simulation]
+replications = 20
+seed = 1

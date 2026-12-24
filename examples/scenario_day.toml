@@ -1,0 +1,22 @@
+# A made-up weekday for a review queue. Every number here is a scenario input.
+name = "Review queue, one weekday (scenario inputs)"
+
+[demand]
+# tasks arriving in each hour, 00:00 to 23:00
+per_interval = [0, 0, 0, 0, 0, 0, 5, 20, 60, 110, 140, 150, 130, 120, 135, 125, 100, 70, 40, 15, 5, 0, 0, 0]
+
+[service]
+aht_seconds = 300
+distribution = "lognormal"
+aht_cv = 0.8
+target_service_level = 0.80
+target_seconds = 120
+max_occupancy = 0.85
+shrinkage = 0.25
+
+[shifts]
+lengths_hours = [4, 8]
+costs = { "4" = 4.4, "8" = 8.0 }   # short shifts cost 10% more per hour
+
+[simulation]
+replications = 20
