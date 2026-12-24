@@ -1,0 +1,1654 @@
+{
+ "date": "2026-12-24",
+ "machine": "arm64 Darwin 25.6.0",
+ "python": "3.12.16",
+ "aht_seconds": 180.0,
+ "target_seconds": 20.0,
+ "replications": 10,
+ "arrivals_per_run_base": 60000,
+ "mmc_grid": [
+  {
+   "servers": 1,
+   "rho": 0.5,
+   "hours_per_run": 6000.0,
+   "p_wait": {
+    "theory": 0.5,
+    "sim": 0.5002092435062376,
+    "ci_low": 0.49639307231830493,
+    "ci_high": 0.5040254146941703,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.5270202655466173,
+    "sim": 0.5266826037454598,
+    "ci_low": 0.5225186725331504,
+    "ci_high": 0.5308465349577692,
+    "inside": true
+   },
+   "asa": {
+    "theory": 180.0,
+    "sim": 180.26396108982675,
+    "ci_low": 175.71297235035902,
+    "ci_high": 184.81494982929448,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 1,
+   "rho": 0.7,
+   "hours_per_run": 4285.7,
+   "p_wait": {
+    "theory": 0.7,
+    "sim": 0.7006827491156404,
+    "ci_low": 0.6982388283198944,
+    "ci_high": 0.7031266699113865,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.3229487296625959,
+    "sim": 0.32235679856484833,
+    "ci_low": 0.3199382272443937,
+    "ci_high": 0.324775369885303,
+    "inside": true
+   },
+   "asa": {
+    "theory": 419.9999999999999,
+    "sim": 423.69029552867124,
+    "ci_low": 415.9355166944628,
+    "ci_high": 431.44507436287967,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 1,
+   "rho": 0.8,
+   "hours_per_run": 3750.0,
+   "p_wait": {
+    "theory": 0.7999999999999999,
+    "sim": 0.8002516679798622,
+    "ci_low": 0.7967062637613842,
+    "ci_high": 0.8037970721983403,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.21758170201231963,
+    "sim": 0.21718858261821022,
+    "ci_low": 0.2133085509626157,
+    "ci_high": 0.22106861427380475,
+    "inside": true
+   },
+   "asa": {
+    "theory": 720.0000000000001,
+    "sim": 728.8284057538937,
+    "ci_low": 703.4712608292845,
+    "ci_high": 754.1855506785029,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 1,
+   "rho": 0.9,
+   "hours_per_run": 10000.0,
+   "p_wait": {
+    "theory": 0.9000000000000002,
+    "sim": 0.9000893383287695,
+    "ci_low": 0.8975656957839518,
+    "ci_high": 0.9026129808735871,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.10994464963546968,
+    "sim": 0.10986146535324477,
+    "ci_low": 0.10716337083788245,
+    "ci_high": 0.11255955986860709,
+    "inside": true
+   },
+   "asa": {
+    "theory": 1620.0000000000007,
+    "sim": 1640.5887201042394,
+    "ci_low": 1563.5345876734934,
+    "ci_high": 1717.6428525349854,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 1,
+   "rho": 0.95,
+   "hours_per_run": 18947.4,
+   "p_wait": {
+    "theory": 0.9500000000000002,
+    "sim": 0.9512089336947825,
+    "ci_low": 0.9500199563841342,
+    "ci_high": 0.9523979110054309,
+    "inside": false
+   },
+   "service_level": {
+    "theory": 0.05526314439534796,
+    "sim": 0.05397049459665322,
+    "ci_low": 0.052674449456714484,
+    "ci_high": 0.05526653973659196,
+    "inside": true
+   },
+   "asa": {
+    "theory": 3420.0000000000055,
+    "sim": 3546.699857009763,
+    "ci_low": 3362.7553461179145,
+    "ci_high": 3730.6443679016115,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 2,
+   "rho": 0.5,
+   "hours_per_run": 3000.0,
+   "p_wait": {
+    "theory": 0.33333333333333337,
+    "sim": 0.3352996709139744,
+    "ci_low": 0.3332077580665907,
+    "ci_high": 0.3373915837613581,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.7017202277285434,
+    "sim": 0.6997699713283028,
+    "ci_low": 0.6974528838499845,
+    "ci_high": 0.702087058806621,
+    "inside": true
+   },
+   "asa": {
+    "theory": 60.00000000000001,
+    "sim": 60.328870599963615,
+    "ci_low": 58.95309087356748,
+    "ci_high": 61.70465032635975,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 2,
+   "rho": 0.7,
+   "hours_per_run": 2142.9,
+   "p_wait": {
+    "theory": 0.5764705882352942,
+    "sim": 0.5786929709912495,
+    "ci_low": 0.5736196153141275,
+    "ci_high": 0.5837663266683715,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.4607077380405967,
+    "sim": 0.45838703986787943,
+    "ci_low": 0.4532556553776576,
+    "ci_high": 0.46351842435810126,
+    "inside": true
+   },
+   "asa": {
+    "theory": 172.94117647058823,
+    "sim": 177.01916476790353,
+    "ci_low": 171.76820499801545,
+    "ci_high": 182.27012453779162,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 2,
+   "rho": 0.8,
+   "hours_per_run": 1875.0,
+   "p_wait": {
+    "theory": 0.7111111111111112,
+    "sim": 0.7181963079550437,
+    "ci_low": 0.7124893466078894,
+    "ci_high": 0.7239032693021981,
+    "inside": false
+   },
+   "service_level": {
+    "theory": 0.31980178552673466,
+    "sim": 0.31188314865536626,
+    "ci_low": 0.3056341303243468,
+    "ci_high": 0.31813216698638574,
+    "inside": false
+   },
+   "asa": {
+    "theory": 320.0000000000001,
+    "sim": 327.6820743303863,
+    "ci_low": 313.35208662133215,
+    "ci_high": 342.0120620394404,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 2,
+   "rho": 0.9,
+   "hours_per_run": 5000.0,
+   "p_wait": {
+    "theory": 0.8526315789473684,
+    "sim": 0.8507146827469715,
+    "ci_low": 0.8475717041319141,
+    "ci_high": 0.8538576613620289,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.16610681398681426,
+    "sim": 0.16817111920359704,
+    "ci_low": 0.16469153031075195,
+    "ci_high": 0.17165070809644212,
+    "inside": true
+   },
+   "asa": {
+    "theory": 767.3684210526317,
+    "sim": 739.4626807443036,
+    "ci_low": 716.0175675651574,
+    "ci_high": 762.9077939234498,
+    "inside": false
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 2,
+   "rho": 0.95,
+   "hours_per_run": 9473.7,
+   "p_wait": {
+    "theory": 0.9256410256410257,
+    "sim": 0.9245361571884411,
+    "ci_low": 0.923641807172301,
+    "ci_high": 0.9254305072045811,
+    "inside": false
+   },
+   "service_level": {
+    "theory": 0.08458694734588212,
+    "sim": 0.08581733979315131,
+    "ci_low": 0.08476385340416454,
+    "ci_high": 0.0868708261821381,
+    "inside": false
+   },
+   "asa": {
+    "theory": 1666.1538461538485,
+    "sim": 1666.1237952041156,
+    "ci_low": 1618.8227640302625,
+    "ci_high": 1713.4248263779687,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 5,
+   "rho": 0.5,
+   "hours_per_run": 1200.0,
+   "p_wait": {
+    "theory": 0.1303712974551523,
+    "sim": 0.13035122201812602,
+    "ci_low": 0.12814106787029886,
+    "ci_high": 0.13256137616595318,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.901248288433854,
+    "sim": 0.9015491667204281,
+    "ci_low": 0.8989936229028023,
+    "ci_high": 0.9041047105380539,
+    "inside": true
+   },
+   "asa": {
+    "theory": 9.386733416770966,
+    "sim": 9.344875896430608,
+    "ci_low": 8.866143189739594,
+    "ci_high": 9.823608603121622,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 5,
+   "rho": 0.7,
+   "hours_per_run": 857.1,
+   "p_wait": {
+    "theory": 0.3778382266984397,
+    "sim": 0.3813548009656166,
+    "ci_low": 0.37604224043470397,
+    "ci_high": 0.3866673614965292,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.6801668461346939,
+    "sim": 0.6769390914397124,
+    "ci_low": 0.6719527293461633,
+    "ci_high": 0.6819254535332615,
+    "inside": true
+   },
+   "asa": {
+    "theory": 45.34058720381277,
+    "sim": 45.80883938849849,
+    "ci_low": 44.14056635321369,
+    "ci_high": 47.47711242378329,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 5,
+   "rho": 0.8,
+   "hours_per_run": 750.0,
+   "p_wait": {
+    "theory": 0.5541125541125543,
+    "sim": 0.5579881234961034,
+    "ci_low": 0.5492632276778987,
+    "ci_high": 0.5667130193143081,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.5041583006396564,
+    "sim": 0.4999536527466514,
+    "ci_low": 0.4904300152422592,
+    "ci_high": 0.5094772902510435,
+    "inside": true
+   },
+   "asa": {
+    "theory": 99.74025974025977,
+    "sim": 102.89128253857787,
+    "ci_low": 96.21117335474554,
+    "ci_high": 109.5713917224102,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 5,
+   "rho": 0.9,
+   "hours_per_run": 2000.0,
+   "p_wait": {
+    "theory": 0.7624932207329356,
+    "sim": 0.7636256577089169,
+    "ci_low": 0.7607113106710127,
+    "ci_high": 0.766540004746821,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.27871231787046324,
+    "sim": 0.2772987332347482,
+    "ci_low": 0.2735695353828801,
+    "ci_high": 0.2810279310866163,
+    "inside": true
+   },
+   "asa": {
+    "theory": 274.4975594638568,
+    "sim": 279.80249223107256,
+    "ci_low": 267.3375552596705,
+    "ci_high": 292.2674292024746,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 5,
+   "rho": 0.95,
+   "hours_per_run": 3789.5,
+   "p_wait": {
+    "theory": 0.8777990246752342,
+    "sim": 0.8806027258454707,
+    "ci_low": 0.8764692600320075,
+    "ci_high": 0.8847361916589339,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.1462487385925033,
+    "sim": 0.143038429394757,
+    "ci_low": 0.13801986427607096,
+    "ci_high": 0.14805699451344304,
+    "inside": true
+   },
+   "asa": {
+    "theory": 632.0152977661686,
+    "sim": 653.9290496699309,
+    "ci_low": 629.3024954974334,
+    "ci_high": 678.5556038424285,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 10,
+   "rho": 0.5,
+   "hours_per_run": 600.0,
+   "p_wait": {
+    "theory": 0.036105359158320194,
+    "sim": 0.03647300171828463,
+    "ci_low": 0.03501766180006629,
+    "ci_high": 0.03792834163650297,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.9792844266759602,
+    "sim": 0.9790508191619223,
+    "ci_low": 0.9777582298814201,
+    "ci_high": 0.9803434084424244,
+    "inside": true
+   },
+   "asa": {
+    "theory": 1.299792929699527,
+    "sim": 1.3567732091390472,
+    "ci_low": 1.2226949973553418,
+    "ci_high": 1.4908514209227526,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 10,
+   "rho": 0.7,
+   "hours_per_run": 428.6,
+   "p_wait": {
+    "theory": 0.2217312158838154,
+    "sim": 0.2189536570047954,
+    "ci_low": 0.21136829473376034,
+    "ci_high": 0.22653901927583048,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.84112264128765,
+    "sim": 0.8434478564619493,
+    "ci_low": 0.8357184479575763,
+    "ci_high": 0.8511772649663223,
+    "inside": true
+   },
+   "asa": {
+    "theory": 13.303872953028923,
+    "sim": 13.00840593569275,
+    "ci_low": 12.142548037552833,
+    "ci_high": 13.874263833832666,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 10,
+   "rho": 0.8,
+   "hours_per_run": 375.0,
+   "p_wait": {
+    "theory": 0.40918015079644354,
+    "sim": 0.41016496052845347,
+    "ci_low": 0.40387528751023255,
+    "ci_high": 0.4164546335466744,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.672354148726148,
+    "sim": 0.6722060543747903,
+    "ci_low": 0.6658454273149014,
+    "ci_high": 0.6785666814346792,
+    "inside": true
+   },
+   "asa": {
+    "theory": 36.826213571679915,
+    "sim": 36.43522651389812,
+    "ci_low": 34.884037007198536,
+    "ci_high": 37.98641602059771,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 10,
+   "rho": 0.9,
+   "hours_per_run": 1000.0,
+   "p_wait": {
+    "theory": 0.6687315241076971,
+    "sim": 0.6679279112563498,
+    "ci_low": 0.6607439755249588,
+    "ci_high": 0.6751118469877407,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.401592739835236,
+    "sim": 0.402322544453131,
+    "ci_low": 0.39449850141310616,
+    "ci_high": 0.4101465874931558,
+    "inside": true
+   },
+   "asa": {
+    "theory": 120.37167433938548,
+    "sim": 119.51110101976528,
+    "ci_low": 115.12602495897511,
+    "ci_high": 123.89617708055545,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 10,
+   "rho": 0.95,
+   "hours_per_run": 1894.7,
+   "p_wait": {
+    "theory": 0.8255855781256988,
+    "sim": 0.8270139242388671,
+    "ci_low": 0.8204771949637373,
+    "ci_high": 0.8335506535139969,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.2190295049791291,
+    "sim": 0.2177782349236718,
+    "ci_low": 0.20982977645187603,
+    "ci_high": 0.22572669339546755,
+    "inside": true
+   },
+   "asa": {
+    "theory": 297.21080812525156,
+    "sim": 296.75777230894346,
+    "ci_low": 278.4791955651312,
+    "ci_high": 315.0363490527557,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 20,
+   "rho": 0.5,
+   "hours_per_run": 300.0,
+   "p_wait": {
+    "theory": 0.0037311260441267196,
+    "sim": 0.0035968144129012334,
+    "ci_low": 0.0030211954977250443,
+    "ci_high": 0.0041724333280774226,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.998771739469646,
+    "sim": 0.9989079781704404,
+    "ci_low": 0.9986602175706795,
+    "ci_high": 0.9991557387702014,
+    "inside": true
+   },
+   "asa": {
+    "theory": 0.06716026879428096,
+    "sim": 0.05932482383904194,
+    "ci_low": 0.047788953930609404,
+    "ci_high": 0.07086069374747447,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 20,
+   "rho": 0.7,
+   "hours_per_run": 214.3,
+   "p_wait": {
+    "theory": 0.09356124347143041,
+    "sim": 0.0934593140904368,
+    "ci_low": 0.08975601427383106,
+    "ci_high": 0.09716261390704253,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.9519640559237913,
+    "sim": 0.9523368413791824,
+    "ci_low": 0.9491702466101022,
+    "ci_high": 0.9555034361482626,
+    "inside": true
+   },
+   "asa": {
+    "theory": 2.8068373041429124,
+    "sim": 2.7084224199951135,
+    "ci_low": 2.476051383802917,
+    "ci_high": 2.94079345618731,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 20,
+   "rho": 0.8,
+   "hours_per_run": 187.5,
+   "p_wait": {
+    "theory": 0.2560777938390579,
+    "sim": 0.2501500483760418,
+    "ci_low": 0.2415202100127939,
+    "ci_high": 0.25877988673928976,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.835807940677987,
+    "sim": 0.8424896217095416,
+    "ci_low": 0.8354676504466328,
+    "ci_high": 0.8495115929724503,
+    "inside": true
+   },
+   "asa": {
+    "theory": 11.523500722757603,
+    "sim": 10.567892079351456,
+    "ci_low": 9.945326771788384,
+    "ci_high": 11.190457386914527,
+    "inside": false
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 20,
+   "rho": 0.9,
+   "hours_per_run": 500.0,
+   "p_wait": {
+    "theory": 0.5507690048161178,
+    "sim": 0.5525943197624124,
+    "ci_low": 0.5405718340932061,
+    "ci_high": 0.5646168054316186,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.5589786574764669,
+    "sim": 0.5567354852583463,
+    "ci_low": 0.5430498131104549,
+    "ci_high": 0.5704211574062377,
+    "inside": true
+   },
+   "asa": {
+    "theory": 49.5692104334506,
+    "sim": 49.89608695608284,
+    "ci_low": 45.713447454085475,
+    "ci_high": 54.078726458080205,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 20,
+   "rho": 0.95,
+   "hours_per_run": 947.4,
+   "p_wait": {
+    "theory": 0.7554012320910866,
+    "sim": 0.7546885545325287,
+    "ci_low": 0.7492132298617155,
+    "ci_high": 0.7601638792033419,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.3240372775548789,
+    "sim": 0.32527863345454117,
+    "ci_low": 0.3179984291789106,
+    "ci_high": 0.33255883773017175,
+    "inside": true
+   },
+   "asa": {
+    "theory": 135.97222177639557,
+    "sim": 132.65946514283118,
+    "ci_low": 123.81844015441251,
+    "ci_high": 141.50049013124985,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 50,
+   "rho": 0.5,
+   "hours_per_run": 120.0,
+   "p_wait": {
+    "theory": 7.2043267219506594e-06,
+    "sim": 9.24785032191951e-06,
+    "ci_low": -5.048422659999134e-06,
+    "ci_high": 2.3544123303838152e-05,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.9999995520600065,
+    "sim": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "inside": true
+   },
+   "asa": {
+    "theory": 5.1871152398044744e-05,
+    "sim": 2.7201819405868027e-05,
+    "ci_low": -2.198691220227843e-05,
+    "ci_high": 7.639055101401449e-05,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 50,
+   "rho": 0.7,
+   "hours_per_run": 85.7,
+   "p_wait": {
+    "theory": 0.01102507467644742,
+    "sim": 0.011836510897622709,
+    "ci_low": 0.009963551055081012,
+    "ci_high": 0.013709470740164405,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.9979176323741569,
+    "sim": 0.9972044917391492,
+    "ci_low": 0.9961867077112703,
+    "ci_high": 0.998222275767028,
+    "inside": true
+   },
+   "asa": {
+    "theory": 0.13230089611736906,
+    "sim": 0.16485667648893182,
+    "ci_low": 0.1133010476575914,
+    "ci_high": 0.21641230532027222,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 50,
+   "rho": 0.8,
+   "hours_per_run": 75.0,
+   "p_wait": {
+    "theory": 0.08695254952676607,
+    "sim": 0.08744846563452915,
+    "ci_low": 0.08044109898065344,
+    "ci_high": 0.09445583228840487,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.971375830423769,
+    "sim": 0.9721789108256624,
+    "ci_low": 0.9678590004821159,
+    "ci_high": 0.9764988211692089,
+    "inside": true
+   },
+   "asa": {
+    "theory": 1.5651458914817893,
+    "sim": 1.5359332515984698,
+    "ci_low": 1.3020253694113,
+    "ci_high": 1.7698411337856397,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 50,
+   "rho": 0.9,
+   "hours_per_run": 200.0,
+   "p_wait": {
+    "theory": 0.36386446720698845,
+    "sim": 0.35643451187805575,
+    "ci_low": 0.3447736743486309,
+    "ci_high": 0.3680953494074806,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.7912315172551869,
+    "sim": 0.7986035728857261,
+    "ci_low": 0.787348858904854,
+    "ci_high": 0.8098582868665983,
+    "inside": true
+   },
+   "asa": {
+    "theory": 13.099120819451585,
+    "sim": 12.656381515498287,
+    "ci_low": 11.518573631337304,
+    "ci_high": 13.79418939965927,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 50,
+   "rho": 0.95,
+   "hours_per_run": 378.9,
+   "p_wait": {
+    "theory": 0.6290947299151718,
+    "sim": 0.6341506188710733,
+    "ci_low": 0.6265903796136088,
+    "ci_high": 0.6417108581285378,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.5234826796309495,
+    "sim": 0.5162508119436321,
+    "ci_low": 0.5061561884938581,
+    "ci_high": 0.5263454353934061,
+    "inside": true
+   },
+   "asa": {
+    "theory": 45.29482055389237,
+    "sim": 47.27980087728239,
+    "ci_low": 44.46758144952603,
+    "ci_high": 50.09202030503875,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 100,
+   "rho": 0.5,
+   "hours_per_run": 60.0,
+   "p_wait": {
+    "theory": 3.2606387042757104e-10,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.9999999999987395,
+    "sim": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "inside": true
+   },
+   "asa": {
+    "theory": 1.1738299335392556e-09,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 100,
+   "rho": 0.7,
+   "hours_per_run": 42.9,
+   "p_wait": {
+    "theory": 0.0004592538547104633,
+    "sim": 0.00037188800970452864,
+    "ci_low": 0.00012747888635839547,
+    "ci_high": 0.0006162971330506619,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.9999836165810424,
+    "sim": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "inside": false
+   },
+   "asa": {
+    "theory": 0.00275552312826278,
+    "sim": 0.0016048621730530813,
+    "ci_low": 0.00034131968903298874,
+    "ci_high": 0.002868404657073174,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 100,
+   "rho": 0.8,
+   "hours_per_run": 37.5,
+   "p_wait": {
+    "theory": 0.01964642663435952,
+    "sim": 0.01928284556842306,
+    "ci_low": 0.014574662425805672,
+    "ci_high": 0.023991028711040446,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.9978709555822605,
+    "sim": 0.9981063707879125,
+    "ci_low": 0.9970217403249303,
+    "ci_high": 0.9991910012508948,
+    "inside": true
+   },
+   "asa": {
+    "theory": 0.1768178397092357,
+    "sim": 0.17025137256233966,
+    "ci_low": 0.10544845865599872,
+    "ci_high": 0.2350542864686806,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 100,
+   "rho": 0.9,
+   "hours_per_run": 100.0,
+   "p_wait": {
+    "theory": 0.21694048090636656,
+    "sim": 0.21202102856370778,
+    "ci_low": 0.20578441218237323,
+    "ci_high": 0.21825764494504232,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.9285847149139493,
+    "sim": 0.9304334095072055,
+    "ci_low": 0.9247848699549067,
+    "ci_high": 0.9360819490595044,
+    "inside": true
+   },
+   "asa": {
+    "theory": 3.904928656314598,
+    "sim": 3.8284631290552533,
+    "ci_low": 3.530739742443414,
+    "ci_high": 4.126186515667093,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  },
+  {
+   "servers": 100,
+   "rho": 0.95,
+   "hours_per_run": 189.5,
+   "p_wait": {
+    "theory": 0.5064568539130209,
+    "sim": 0.5005311969986459,
+    "ci_low": 0.4858970571478442,
+    "ci_high": 0.5151653368494475,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.7094186476114861,
+    "sim": 0.7158741873923603,
+    "ci_low": 0.7009899231484938,
+    "ci_high": 0.7307584516362268,
+    "inside": true
+   },
+   "asa": {
+    "theory": 18.232446740868752,
+    "sim": 17.913717243751407,
+    "ci_low": 16.766758730400802,
+    "ci_high": 19.06067575710201,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   }
+  }
+ ],
+ "mmc_checks": 105,
+ "mmc_checks_inside": 97,
+ "mmc_max_abs_diff_p_wait": 0.0074299553289327025,
+ "mmc_max_abs_diff_service_level": 0.0079186368713684,
+ "mmc_max_rel_diff_asa": 0.08292693916519045,
+ "erlang_a": [
+  {
+   "servers": 10,
+   "rho": 0.9,
+   "hours_per_run": 1000.0,
+   "p_wait": {
+    "theory": 0.37926154972641624,
+    "sim": 0.3796391920768266,
+    "ci_low": 0.37673758290035975,
+    "ci_high": 0.3825408012532935,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.7393541473293359,
+    "sim": 0.7390934286535946,
+    "ci_low": 0.7365921036867257,
+    "ci_high": 0.7415947536204636,
+    "inside": true
+   },
+   "asa": {
+    "theory": 9.9933354139239,
+    "sim": 10.01758151412044,
+    "ci_low": 9.910195247859033,
+    "ci_high": 10.124967780381848,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.09709143135390112,
+    "sim": 0.09721883276737243,
+    "ci_low": 0.0962983277936469,
+    "ci_high": 0.09813933774109797,
+    "inside": true
+   },
+   "patience": 120.0
+  },
+  {
+   "servers": 10,
+   "rho": 1.1,
+   "hours_per_run": 1636.4,
+   "p_wait": {
+    "theory": 0.6055059065909659,
+    "sim": 0.6055927092670345,
+    "ci_low": 0.6025237623948729,
+    "ci_high": 0.608661656139196,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.5393068021841325,
+    "sim": 0.5393055508263488,
+    "ci_low": 0.5366093022330747,
+    "ci_high": 0.5420017994196229,
+    "inside": true
+   },
+   "asa": {
+    "theory": 19.786852075974224,
+    "sim": 19.797414324616533,
+    "ci_low": 19.628701740119418,
+    "ci_high": 19.966126909113648,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.18077678245312695,
+    "sim": 0.1809584063460547,
+    "ci_low": 0.17958400293344745,
+    "ci_high": 0.18233280975866195,
+    "inside": true
+   },
+   "patience": 120.0
+  },
+  {
+   "servers": 50,
+   "rho": 0.96,
+   "hours_per_run": 375.0,
+   "p_wait": {
+    "theory": 0.46777406855379033,
+    "sim": 0.472887093761971,
+    "ci_low": 0.46628258438153963,
+    "ci_high": 0.4794916031424024,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.7567265249237034,
+    "sim": 0.7524356591952971,
+    "ci_low": 0.7460510899722365,
+    "ci_high": 0.7588202284183577,
+    "inside": true
+   },
+   "asa": {
+    "theory": 10.847700718659341,
+    "sim": 11.056910824194793,
+    "ci_low": 10.759154445793138,
+    "ci_high": 11.354667202596447,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.03091224916219321,
+    "sim": 0.031452255869888604,
+    "ci_low": 0.030660890467601763,
+    "ci_high": 0.03224362127217544,
+    "inside": true
+   },
+   "patience": 360.0
+  },
+  {
+   "servers": 50,
+   "rho": 1.2,
+   "hours_per_run": 300.0,
+   "p_wait": {
+    "theory": 0.7532425253653725,
+    "sim": 0.7532604073872312,
+    "ci_low": 0.750853237156953,
+    "ci_high": 0.7556675776175095,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.6448621551716192,
+    "sim": 0.6443845789477676,
+    "ci_low": 0.6423612547412395,
+    "ci_high": 0.6464079031542956,
+    "inside": true
+   },
+   "asa": {
+    "theory": 10.859014700881607,
+    "sim": 10.864463976789315,
+    "ci_low": 10.809096533215964,
+    "ci_high": 10.919831420362666,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.1822336219872031,
+    "sim": 0.18215302423411445,
+    "ci_low": 0.18125716759993224,
+    "ci_high": 0.18304888086829665,
+    "inside": true
+   },
+   "patience": 60.0
+  },
+  {
+   "servers": 100,
+   "rho": 1.0,
+   "hours_per_run": 180.0,
+   "p_wait": {
+    "theory": 0.5132987982791486,
+    "sim": 0.5101534225316847,
+    "ci_low": 0.5020355777587742,
+    "ci_high": 0.5182712673045953,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.8369290943468859,
+    "sim": 0.8398483584572757,
+    "ci_low": 0.8329873322441236,
+    "ci_high": 0.8467093846704278,
+    "inside": true
+   },
+   "asa": {
+    "theory": 7.004975960873072,
+    "sim": 6.9167502343795775,
+    "ci_low": 6.708213267698539,
+    "ci_high": 7.125287201060616,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.03986099680914713,
+    "sim": 0.03936409780226225,
+    "ci_low": 0.03816408297907231,
+    "ci_high": 0.04056411262545219,
+    "inside": true
+   },
+   "patience": 180.0
+  }
+ ],
+ "erlang_a_checks": 15,
+ "erlang_a_checks_inside": 15,
+ "lognormal": [
+  {
+   "servers": 5,
+   "rho": 0.8,
+   "hours_per_run": 750.0,
+   "p_wait": {
+    "theory": 0.5541125541125543,
+    "sim": 0.5410547980453642,
+    "ci_low": 0.5377247033773936,
+    "ci_high": 0.5443848927133347,
+    "inside": false
+   },
+   "service_level": {
+    "theory": 0.5041583006396564,
+    "sim": 0.5266123899129733,
+    "ci_low": 0.5231272124207257,
+    "ci_high": 0.530097567405221,
+    "inside": false
+   },
+   "asa": {
+    "theory": 99.74025974025977,
+    "sim": 63.44954158637957,
+    "ci_low": 62.04832623694508,
+    "ci_high": 64.85075693581405,
+    "inside": false
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   },
+   "cv": 0.5
+  },
+  {
+   "servers": 5,
+   "rho": 0.8,
+   "hours_per_run": 750.0,
+   "p_wait": {
+    "theory": 0.5541125541125543,
+    "sim": 0.5539649305501012,
+    "ci_low": 0.5457610388333529,
+    "ci_high": 0.5621688222668495,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.5041583006396564,
+    "sim": 0.5066997315728445,
+    "ci_low": 0.4974967392301735,
+    "ci_high": 0.5159027239155155,
+    "inside": true
+   },
+   "asa": {
+    "theory": 99.74025974025977,
+    "sim": 96.76126830170071,
+    "ci_low": 91.56713125266621,
+    "ci_high": 101.9554053507352,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   },
+   "cv": 1.0
+  },
+  {
+   "servers": 5,
+   "rho": 0.8,
+   "hours_per_run": 750.0,
+   "p_wait": {
+    "theory": 0.5541125541125543,
+    "sim": 0.5681749155547982,
+    "ci_low": 0.5584252567269531,
+    "ci_high": 0.5779245743826432,
+    "inside": false
+   },
+   "service_level": {
+    "theory": 0.5041583006396564,
+    "sim": 0.482667129336142,
+    "ci_low": 0.4717289353369392,
+    "ci_high": 0.49360532333534474,
+    "inside": false
+   },
+   "asa": {
+    "theory": 99.74025974025977,
+    "sim": 212.78588460928876,
+    "ci_low": 189.53408958881772,
+    "ci_high": 236.0376796297598,
+    "inside": false
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   },
+   "cv": 2.0
+  },
+  {
+   "servers": 20,
+   "rho": 0.9,
+   "hours_per_run": 500.0,
+   "p_wait": {
+    "theory": 0.5507690048161178,
+    "sim": 0.5421467602728174,
+    "ci_low": 0.5326699000955508,
+    "ci_high": 0.551623620450084,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.5589786574764669,
+    "sim": 0.5914658177563992,
+    "ci_low": 0.5820933919872286,
+    "ci_high": 0.6008382435255697,
+    "inside": false
+   },
+   "asa": {
+    "theory": 49.5692104334506,
+    "sim": 32.74979880417003,
+    "ci_low": 31.383184089487187,
+    "ci_high": 34.116413518852866,
+    "inside": false
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   },
+   "cv": 0.5
+  },
+  {
+   "servers": 20,
+   "rho": 0.9,
+   "hours_per_run": 500.0,
+   "p_wait": {
+    "theory": 0.5507690048161178,
+    "sim": 0.5531021136216171,
+    "ci_low": 0.5453497683591477,
+    "ci_high": 0.5608544588840865,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.5589786574764669,
+    "sim": 0.56238132024341,
+    "ci_low": 0.553431218791004,
+    "ci_high": 0.5713314216958161,
+    "inside": true
+   },
+   "asa": {
+    "theory": 49.5692104334506,
+    "sim": 48.22745214498145,
+    "ci_low": 45.02045428168041,
+    "ci_high": 51.43445000828249,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   },
+   "cv": 1.0
+  },
+  {
+   "servers": 20,
+   "rho": 0.9,
+   "hours_per_run": 500.0,
+   "p_wait": {
+    "theory": 0.5507690048161178,
+    "sim": 0.5670041593122248,
+    "ci_low": 0.5544936988257737,
+    "ci_high": 0.5795146197986759,
+    "inside": false
+   },
+   "service_level": {
+    "theory": 0.5589786574764669,
+    "sim": 0.5224797511457586,
+    "ci_low": 0.5070621609814511,
+    "ci_high": 0.5378973413100662,
+    "inside": false
+   },
+   "asa": {
+    "theory": 49.5692104334506,
+    "sim": 99.25177535709594,
+    "ci_low": 84.02747588298959,
+    "ci_high": 114.47607483120228,
+    "inside": false
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   },
+   "cv": 2.0
+  },
+  {
+   "servers": 50,
+   "rho": 0.95,
+   "hours_per_run": 378.9,
+   "p_wait": {
+    "theory": 0.6290947299151718,
+    "sim": 0.6131380732326531,
+    "ci_low": 0.6058554410346096,
+    "ci_high": 0.6204207054306966,
+    "inside": false
+   },
+   "service_level": {
+    "theory": 0.5234826796309495,
+    "sim": 0.5807840694190787,
+    "ci_low": 0.5718173128363013,
+    "ci_high": 0.589750826001856,
+    "inside": false
+   },
+   "asa": {
+    "theory": 45.29482055389237,
+    "sim": 29.879543850432896,
+    "ci_low": 28.317286294172877,
+    "ci_high": 31.441801406692914,
+    "inside": false
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   },
+   "cv": 0.5
+  },
+  {
+   "servers": 50,
+   "rho": 0.95,
+   "hours_per_run": 378.9,
+   "p_wait": {
+    "theory": 0.6290947299151718,
+    "sim": 0.6316182580673811,
+    "ci_low": 0.623504322542313,
+    "ci_high": 0.6397321935924493,
+    "inside": true
+   },
+   "service_level": {
+    "theory": 0.5234826796309495,
+    "sim": 0.5307553411651729,
+    "ci_low": 0.5208477839648673,
+    "ci_high": 0.5406628983654784,
+    "inside": true
+   },
+   "asa": {
+    "theory": 45.29482055389237,
+    "sim": 43.11651141472406,
+    "ci_low": 40.30998724360304,
+    "ci_high": 45.92303558584508,
+    "inside": true
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   },
+   "cv": 1.0
+  },
+  {
+   "servers": 50,
+   "rho": 0.95,
+   "hours_per_run": 378.9,
+   "p_wait": {
+    "theory": 0.6290947299151718,
+    "sim": 0.6497815331131218,
+    "ci_low": 0.6372802464736929,
+    "ci_high": 0.6622828197525508,
+    "inside": false
+   },
+   "service_level": {
+    "theory": 0.5234826796309495,
+    "sim": 0.46771135104947303,
+    "ci_low": 0.45377814148822493,
+    "ci_high": 0.48164456061072114,
+    "inside": false
+   },
+   "asa": {
+    "theory": 45.29482055389237,
+    "sim": 92.59547881245041,
+    "ci_low": 81.36462773855385,
+    "ci_high": 103.82632988634697,
+    "inside": false
+   },
+   "abandon_rate": {
+    "theory": 0.0,
+    "sim": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "inside": true
+   },
+   "cv": 2.0
+  }
+ ],
+ "seconds": 371.2
+}

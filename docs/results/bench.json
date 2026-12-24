@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-24",
+ "machine": "arm64 Darwin 25.6.0",
+ "python": "3.12.16",
+ "load_average_at_start": [
+  11.970703125,
+  16.74658203125,
+  24.83740234375
+ ],
+ "cpu_count": 10,
+ "repeats": 5,
+ "simulator": [
+  {
+   "case": "one queue, exponential",
+   "events": 720138,
+   "best_seconds": 1.6074812080478296,
+   "median_seconds": 1.7200452089309692,
+   "events_per_second_best": 447991.55125088885,
+   "events_per_second_median": 418673.879186917
+  },
+  {
+   "case": "two classes, skills, patience",
+   "events": 415415,
+   "best_seconds": 0.9903039580676705,
+   "median_seconds": 1.0960745840566233,
+   "events_per_second_best": 419482.3181466204,
+   "events_per_second_median": 379002.4931173294
+  }
+ ],
+ "erlang": {
+  "erlang_c_10000_servers_seconds": 0.0007465829839929938,
+  "erlang_c_10000_servers_value": 0.22277692886414902,
+  "required_agents_5000_erlangs_seconds": 0.006125375046394765,
+  "required_agents_5000_erlangs": 5049
+ },
+ "schedule_real_week": {
+  "intervals": 168,
+  "person_hours_required": 3166,
+  "menus": [
+   {
+    "menu": "4, 6 and 8 hour shifts, same hourly cost",
+    "templates": 489,
+    "greedy_seconds": 0.03578041703440249,
+    "exact_seconds": 0.037575207999907434,
+    "greedy_cost": 3246.0,
+    "optimal_cost": 3200.0,
+    "gap_percent": 1.4375000000000027,
+    "simple_lower_bound": 3166.0
+   },
+   {
+    "menu": "4, 6 and 8 hour shifts, short ones cost 10% and 5% more per hour",
+    "templates": 489,
+    "greedy_seconds": 0.02969479199964553,
+    "exact_seconds": 0.03902233298867941,
+    "greedy_cost": 3315.2,
+    "optimal_cost": 3239.8000000000006,
+    "gap_percent": 2.3273041545774253,
+    "simple_lower_bound": 3166.0
+   },
+   {
+    "menu": "8 hour shifts only",
+    "templates": 161,
+    "greedy_seconds": 0.014256417052820325,
+    "exact_seconds": 0.026328459032811224,
+    "greedy_cost": 3640.0,
+    "optimal_cost": 3544.0,
+    "gap_percent": 2.708803611738153,
+    "simple_lower_bound": 3166.0
+   }
+  ]
+ },
+ "schedule_random_weeks": {
+  "cases": 200,
+  "mean_gap_percent": 3.186301320071838,
+  "median_gap_percent": 2.833782168385146,
+  "p90_gap_percent": 5.067942910862366,
+  "max_gap_percent": 9.49152542372882,
+  "optimal_found_by_greedy": 0
+ },
+ "schedule_small_cases": {
+  "cases": 300,
+  "flow_and_search_agree": 300,
+  "break_cases_proved_optimal": 300,
+  "break_mean_gap_percent": 4.947930997368113,
+  "break_max_gap_percent": 38.46153846153846
+ },
+ "full_plan_seconds": 6.139978792052716,
+ "full_plan_intervals": 168,
+ "seconds": 53.8
+}
