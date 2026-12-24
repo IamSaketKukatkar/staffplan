@@ -1,0 +1,41 @@
+# Two kinds of work, two groups of people, a backlog from yesterday, and a
+# night with nobody on shift. Every number here is a scenario input.
+interval_minutes = 60
+intervals = 48          # two days
+replications = 20
+seed = 7
+
+[[class]]
+name = "urgent"
+aht_seconds = 240
+distribution = "lognormal"
+aht_cv = 0.8
+priority = 0                 # served first
+target_seconds = 60
+deadline_seconds = 1800      # must be finished within 30 minutes
+arrivals = [0,0,0,0,0,0,0,0, 6,10,12,12,10,10,12,12,10,6, 0,0,0,0,0,0,
+            0,0,0,0,0,0,0,0, 6,10,12,12,10,10,12,12,10,6, 0,0,0,0,0,0]
+
+[[class]]
+name = "standard"
+aht_seconds = 420
+distribution = "lognormal"
+aht_cv = 1.2
+priority = 1
+target_seconds = 900
+deadline_seconds = 28800     # must be finished within 8 hours
+backlog = 60                 # left over from yesterday
+arrivals = [0,0,0,0,0,0,0,0, 30,40,45,45,40,40,45,40,30,20, 5,5,0,0,0,0,
+            0,0,0,0,0,0,0,0, 30,40,45,45,40,40,45,40,30,20, 5,5,0,0,0,0]
+
+[[group]]
+name = "seniors"             # can do both
+skills = ["urgent", "standard"]
+staff = [0,0,0,0,0,0,0,0, 2,2,2,2,2,2,2,2,2,2, 0,0,0,0,0,0,
+         0,0,0,0,0,0,0,0, 2,2,2,2,2,2,2,2,2,2, 0,0,0,0,0,0]
+
+[[group]]
+name = "generalists"         # standard work only
+skills = ["standard"]
+staff = [0,0,0,0,0,0,0,0, 5,5,5,5,5,5,5,5,5,5, 0,0,0,0,0,0,
+         0,0,0,0,0,0,0,0, 5,5,5,5,5,5,5,5,5,5, 0,0,0,0,0,0]
